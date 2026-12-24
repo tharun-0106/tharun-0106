@@ -25,7 +25,7 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="Coding"/>
 
-- 🎓 **B.Tech CSE** @ **Amrita Vishwa Vidyapeetham**, Coimbatore · **8.71 CGPA**
+- 🎓 **B.Tech CSE** @ **Amrita Vishwa Vidyapeetham**, Coimbatore · **8.75 CGPA**
 - ⚙️ Backend-leaning: **Go**, **Java / Spring Boot** and **Python / FastAPI** on top of **Postgres**
 - 💥 I chaos-test my own systems: idempotency, outboxes, invariants, linearizability
 - 🎨 I still ship frontends: **React + TypeScript**, motion and the tiny details
